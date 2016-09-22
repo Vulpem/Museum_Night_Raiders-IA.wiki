@@ -3,10 +3,14 @@ There will be a constant number of museum workers around the museum. A museum wo
 Every museum worker needs a certain time to do his job, depending on the location he is currently at. He'll spend a certain amount of seconds for each customer that needs his services.
 
 # Jobs
-## Snacks vendor - about 10 seconds per customer.
-## Lunch vendor - about 20 seconds per customer.
-## Plushie vendor - about 15 seconds per customer.
-## Clean a bathroom - about 45 seconds.
+## Snacks vendor
+about 10 seconds per customer.
+## Lunch vendor
+about 20 seconds per customer.
+## Plushie vendor
+about 15 seconds per customer.
+## Clean a bathroom
+about 45 seconds.
 
 A worker will stay doing his current job until he's requested somewhere else.
 If any place the worker could be has more than double the customers he has for each worker, he'll go there.
