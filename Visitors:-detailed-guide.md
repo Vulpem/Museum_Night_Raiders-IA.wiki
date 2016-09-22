@@ -1,5 +1,7 @@
 Visitors will randomly enter the museum through the main door: during the first hours while the museum is open they'll come abundantly, and the ratio will decrease during the day, reaching 0 at mid afternoon.   
 
+Visitors can only walk through open spaces, they can't open doors and won't stay in enclosed or "restricted" areas.
+
 
 # Hunger
 
