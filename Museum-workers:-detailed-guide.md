@@ -23,3 +23,8 @@ For example, a plushie vendor has 3 people waiting for him to attend them. He'd 
 10 (3*3 + 1) or more people and two workers.
 etc.
 )
+
+#Actions a museum worker can make:
+Move
+Wait (in a job, but no customers and isn't needed anywhere)
+Work
