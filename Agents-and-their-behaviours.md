@@ -1,4 +1,7 @@
+[[Museum: detailed guide]]
+
 ##Visitors
+[[Visitors: detailed guide]]
 
 Visitors are the outside people who come to se the museum. They'll have 4 different necessities they'll try to keep satiated at all times. Once one gets low, they'll prioritise it and, if any of them gets too low or has no way to being satiated, they'll leave the museum. All visitors have certain ways of improving each one:
 
@@ -12,6 +15,7 @@ Visitors are the outside people who come to se the museum. They'll have 4 differ
 
 
 ##Guards
+[[Guards: detailed guide]]
 
 Guards are here for the job, not to have fun. They'll simply patrol around the museum looking for suspicious activity. They'll tend to patrol areas where there's crowds, or where the last suspicious activity was seen. They'll run to investigate if they notice any missing piece or anything out of place happens. They can catch the player if they get close enough to him and are able to recognise him as a thief.
 
@@ -19,9 +23,11 @@ They have only one bar: suspicion. This directly affects how the guards see the 
 
 
 ##Museum workers
+[[Museum workers: detailed guide]]
 
 They act similarly to visitors, although they don't have the "entertainment" or "hunger" bars. They'll stay in their location selling plushies, serving food or cleaning the bathrooms. They may move if their attention is needed somewhere else.
 
 
 ##The thief
+[[Thief: detailed guide]]
 The player will control the thief, so he'll do whatever he wants!
