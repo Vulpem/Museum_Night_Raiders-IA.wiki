@@ -1,7 +1,7 @@
 Visitors will randomly enter the museum through the main door: during the first hours while the museum is open they'll come abundantly, and the ratio will decrease during the day, reaching 0 at mid afternoon.
 
 
-# Hunger 0/100
+# Hunger
 
 It will decrease at a constant ratio while the visitor is in the museum.
 
@@ -16,7 +16,7 @@ When lunch time comes, every visitor below 60% hunger will actively search for a
 
 
 
-# Entertainment 0/100
+# Entertainment
 
 Entertainment will decrease at a constant ratio while the visitor is in the museum.
 It's decreasing ratio will increase while the visitors are crossing expositions they've already seen, increasing each time the visitor goes through that same exposition.
