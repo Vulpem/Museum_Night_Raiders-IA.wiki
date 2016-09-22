@@ -26,5 +26,7 @@ etc.
 
 #Actions a museum worker can make:
 Move
+
 Wait (in a job, but no customers and isn't needed anywhere)
+
 Work
