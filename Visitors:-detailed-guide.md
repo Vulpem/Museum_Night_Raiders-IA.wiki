@@ -54,20 +54,20 @@ Pendant
 
 Each visitor will come to the museum with a certain amount of money, it won't increase. They can spend it on different things, from cheaper to the most expensive:
 
-Bathroom.
-Snack.
-Plushie.
-Lunch.
+Bathroom.   
+Snack.   
+Plushie.   
+Lunch.   
 
 
 # Actions a visitor can make
-Move (slowly, normally, running)
-Eat a snack
-Eat lunch
-Stare at an exposition
-Buy a plushie
-Go to the bathroom
-Wait in a queue
-Search actively (for any place that may cover urgent needs)
-Leave
+Move (slowly, normally, running)   
+Eat a snack   
+Eat lunch   
+Stare at an exposition   
+Buy a plushie   
+Go to the bathroom   
+Wait in a queue   
+Search actively (for any place that may cover urgent needs)   
+Leave   
 (Pending the suspicion ones)
