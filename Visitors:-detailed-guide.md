@@ -72,4 +72,5 @@ Go to the bathroom
 Wait in a queue   
 Search actively (for any place that may cover urgent needs)   
 Leave   
+Alarm a guard
 (Pending the suspicion ones)
