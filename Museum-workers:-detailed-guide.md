@@ -16,17 +16,15 @@ A worker will stay doing his current job until he's requested somewhere else.
 If any place the worker could be has more than double the customers he has for each worker, he'll go there.
 They won't interrumpt a job they're alreadi making: they won't move until the current countdown ends (until they finish with their customer or end cleaning the bathroom). Although, a bathroom that needs cleaning will always be prioritised over other works.
 
-(
-For example, a plushie vendor has 3 people waiting for him to attend them. He'd only leave his post if there was another work with:
-4 (3 + 1) or more people and no workers.
-7 (3*2 + 1) or more people and only one worker.
-10 (3*3 + 1) or more people and two workers.
-etc.
-)
+(   
+For example, a plushie vendor has 3 people waiting for him to attend them. He'd only leave his post if there was another work with:   
+4 (3 + 1) or more people and no workers.   
+7 (3*2 + 1) or more people and only one worker.   
+10 (3*3 + 1) or more people and two workers.   
+etc.   
+)   
 
 #Actions a museum worker can make:
-Move
-
-Wait (in a job, but no customers and isn't needed anywhere)
-
-Work
+Move   
+Wait (in a job, but no customers and isn't needed anywhere)   
+Work   
