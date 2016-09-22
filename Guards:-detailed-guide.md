@@ -8,6 +8,9 @@ It will increase if they see anything out of the ordinary, like a missing painti
 It will greatly increase whenever a visitor tells a guard about the player, about 60%.   
 It will max when they see the player commiting a cryme.   
 
+If a guard sees a door that's closed and should be open or viceversa, he'll fix it and inspect the adjacent room, as well as raising his suspicion by 10%.
+If a guard sees a room that's dark that shouldn't be dark, he'll turn on the lights again and his suspicion will raise by 15%.
+
 While it's under 60% it has no effect.   
 When it reaches 60%, the guard will always stare at the thief while he is in the same room, but won't act.   
 When it reaches 80%, the guard will follow the player around.   
@@ -19,6 +22,7 @@ If a guard comes close enough to the player while trying to capture him, the pla
 
 #Actions a guard can make:
 Stay stationary   
+Listen to a visitor/worker   
 Wander around a room   
 Move to another room   
 Follow the player (calmly)   
