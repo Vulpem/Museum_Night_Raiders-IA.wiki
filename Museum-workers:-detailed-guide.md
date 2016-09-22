@@ -2,6 +2,8 @@ There will be a constant number of museum workers around the museum. A museum wo
 
 Every museum worker needs a certain time to do his job, depending on the location he is currently at. He'll spend a certain amount of seconds for each customer that needs his services.
 
+Museum workers can walk through any door and traverse any room, even if it's closed, altough they'll leave the doors just as they were. If they see the player in a "enclosed" area, a room with all it's doors closed, they'll go alarm a guard about the player.
+
 # Jobs
 ## Snacks vendor
 about 10 seconds per customer.
@@ -28,3 +30,4 @@ etc.
 Move   
 Wait (in a job, but no customers and isn't needed anywhere)   
 Work   
+Alarm a guard   
