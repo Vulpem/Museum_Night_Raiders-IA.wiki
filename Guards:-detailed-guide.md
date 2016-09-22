@@ -1,0 +1,1 @@
+There will be a constant number of guards around the museum. They'll stay in a certain room moving around until they're needed somewhere else.
