@@ -1,6 +1,7 @@
 Visitors will randomly enter the museum through the main door: during the first hours while the museum is open they'll come abundantly, and the ratio will decrease during the day, reaching 0 at mid afternoon.
 
-Hunger 0/100
+
+# Hunger 0/100
 
 It will decrease at a constant ratio while the visitor is in the museum.
 
@@ -15,7 +16,7 @@ When lunch time comes, every visitor below 60% hunger will actively search for a
 
 
 
-Entertainment 0/100
+# Entertainment 0/100
 
 Entertainment will decrease at a constant ratio while the visitor is in the museum.
 It's decreasing ratio will increase while the visitors are crossing expositions they've already seen, increasing each time the visitor goes through that same exposition.
@@ -32,7 +33,7 @@ If their entertainment is below 30% they'll walk slower.
 If their entertainment is below 10%, they'll leave.
 
 
-Bathroom
+# Bathroom
 
 The need for a bathroom will constantly increase while the visitor is in the museum.
 After eating a snack, it will increase a 20%.
@@ -44,12 +45,12 @@ If their need for a bathroom si over 90% they'll actively look for a bathroom an
 If their need for a bathroom reaches 100% they'll run out of the museum.
 
 
-Suspicion
+# Suspicion
 
 Pendant
 
 
-Money
+# Money
 
 Each visitor will come to the museum with a certain amount of money, it won't increase. They can spend it on different things, from cheaper to the most expensive:
 
