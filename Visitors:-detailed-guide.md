@@ -58,3 +58,16 @@ Bathroom.
 Snack.
 Plushie.
 Lunch.
+
+
+# Actions a visitor can make
+Move (slowly, normally, running)
+Eat a snack
+Eat lunch
+Stare at an exposition
+Buy a plushie
+Go to the bathroom
+Wait in a queue
+Search actively (for any place that may cover urgent needs)
+Leave
+(Pending the suspicion ones)
