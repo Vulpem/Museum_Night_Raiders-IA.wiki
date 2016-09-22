@@ -7,11 +7,13 @@ Visitors are the outside people who come to se the museum. They'll have 4 differ
 
 * **Hunger**: When this gets too low, visitors will go get a snack somewhere, spending some of their money. Snacks, though, will only recover partially this necessity: during lunchtime the restaurant will open and visitors will be able to fully restore his hunger there.
 
-* **Entertainment**: This measures the visitor's satisfaction with the museum expositions. It will increase each time the visitor looks at an exposition. Things that may cause a visitor to get bored could be long walks to get from one part of the museum to another or having to get through the same exposition too many times.
+* **Entertainment**: This measures the visitor's satisfaction with the museum expositions or shops. It will increase each time the visitor looks at an exposition. Things that may cause a visitor to get bored could be long walks to get from one part of the museum to another or having to get through the same exposition too many times.
 
 * **Bathroom**: Lets call this necessity "need for a bathroom. It's pretty self explanatory. It greatly depletes after a visitor eats anything.
 
 * **Suspicion**: This one's special. Seeing the player do to many suspicious around them will raise this one. If it gets too high, the visitors will probably alarm a guard.
+
+* **Money**: Even though this isn't considered a necessity to cover, each visitor will have a limited amount of money they can spend. If they run out, they won't be able to use a lot of services around the museum and they'll leave sooner.
 
 
 ##Guards
