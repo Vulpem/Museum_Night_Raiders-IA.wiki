@@ -14,7 +14,7 @@ about 45 seconds.
 
 A worker will stay doing his current job until he's requested somewhere else.
 If any place the worker could be has more than double the customers he has for each worker, he'll go there.
-They won't interrumpt a job they're alreadi making: they won't move until the current countdown ends (until they finish with their customer or end cleaning the bathroom).
+They won't interrumpt a job they're alreadi making: they won't move until the current countdown ends (until they finish with their customer or end cleaning the bathroom). Although, a bathroom that needs cleaning will always be prioritised over other works.
 
 (
 For example, a plushie vendor has 3 people waiting for him to attend them. He'd only leave his post if there was another work with:
