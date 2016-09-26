@@ -6,5 +6,4 @@ Explore the museum, plan it's rooms and cause trouble to distract everyone!
 
 Steal and make enough cash to make a comfortable living and you'll win! But get caught and prison awaits you.
 
-
-ToIgnore: [[Agents and their behaviours]]
+#WIP
