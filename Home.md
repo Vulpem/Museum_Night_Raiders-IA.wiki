@@ -21,6 +21,7 @@ Stealth:
 - If all the information is always clear, the player will loose because of it's mistakes and not unclear-ness. It feels fair.
 
 Things that would be good to do:
+- Peek around a door/corner (look around without being seen).
 - Mark the last sighting (of the player or an enemy).
 - Different guard states: Patrolling (calm), searching(intrigued), alerted(saw the player).
 - Doors are our friends.
