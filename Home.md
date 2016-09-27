@@ -32,6 +32,6 @@ Things that would be good to do:
 - Hiding spots around the level.
 - Diferent solutions for a same puzzle.
 
-References: Mark of the ninja; Invisible.Inc
-[Like a ninja - Extra Credits about Stealth](https://youtu.be/UC22ZF21Llk)
-[Mark of the ninja - Extra Credits](https://youtu.be/6vJNqseX-rs)
+References: Mark of the ninja; Invisible.Inc     
+[Like a ninja - Extra Credits about Stealth](https://youtu.be/UC22ZF21Llk)     
+[Mark of the ninja - Extra Credits](https://youtu.be/6vJNqseX-rs)    
